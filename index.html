@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070e1b">
+<title>MetricFlow Growth | B2B Conversion Audits & Lead Generation</title>
+<meta name="description" content="Get a free one-page website or video conversion audit. MetricFlow Growth helps B2B teams improve conversions and reach verified decision-makers.">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#070e1b;--line:#213043;--green:#55edbf;--muted:#adbbcf;--violet:#aca6ff}
+html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{margin:0;background:var(--bg);color:#f7faff;font:16px/1.6 "Segoe UI",Arial,sans-serif}
+.wrap{width:min(1160px,88%);margin:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+svg{display:block}
+.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+header{position:sticky;top:0;background:#070e1bef;backdrop-filter:blur(22px);z-index:5;border-bottom:1px solid #ffffff12}
+nav,.brand,.links,.btn,.actions,.label,.more,.mail{display:flex;align-items:center}
+nav{height:78px;justify-content:space-between}
+.brand{gap:10px;font-size:21px;font-weight:700;letter-spacing:-.85px;line-height:1}
+.brand span span{font-weight:400;color:#c3cddd}
+.links{gap:36px;font-size:15px;color:#c6d0df;font-weight:500}
+.links a:hover,.more:hover{color:white}
+.btn{justify-content:center;gap:13px;border-radius:10px;padding:0 23px;min-height:54px;background:var(--green);color:#061d19;font-weight:650;border:1px solid transparent;transition:.2s;box-shadow:0 6px 32px #24d49d12}
+.btn:hover{transform:translateY(-2px);background:#8bffda}
+nav .btn{min-height:43px;padding:0 17px;font-size:14px;gap:9px}
+.outline{background:#101a2a99;color:white;border-color:#344257;box-shadow:none}
+.outline:hover{background:#18263b;border-color:#566785}
+:focus-visible{outline:3px solid #b3aaff;outline-offset:5px}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 83% 40%,#12243b 0,transparent 53%)}
+.hero .wrap{position:relative;padding:clamp(76px,7.3vw,110px) 0 clamp(80px,8vw,124px)}
+.label{gap:11px;font:600 12px/1.4 Consolas,monospace;text-transform:uppercase;color:var(--green);letter-spacing:1.9px}
+.label:before{content:"";width:25px;height:2px;background:currentColor}
+.hero .label{display:inline-flex;border:1px solid #2b534f;background:#0c2529;border-radius:30px;padding:7px 14px;letter-spacing:1.5px;font-size:11.5px}
+.hero .label:before{width:7px;height:7px;border-radius:50%;box-shadow:0 0 10px #43ffd5}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-weight:650;letter-spacing:-.055em;line-height:1.08}
+h1{font-size:clamp(56px,5.68vw,82px);margin:24px 0;line-height:1.04}
+h1 span{color:var(--green);background:linear-gradient(105deg,#53edb5,#65eadc 63%,#90caef);background-clip:text;-webkit-text-fill-color:transparent}
+p{color:var(--muted)}
+.intro{font-size:clamp(17px,1.36vw,20px);max-width:525px;width:48%;line-height:1.65}
+.actions{gap:14px;flex-wrap:wrap;margin-top:34px}
+.art{position:absolute;z-index:-1;width:68%;height:auto;top:50%;left:44%;transform:translateY(-50%);overflow:visible}
+.dash{animation:flow 18s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-800}}
+.block{padding:88px 0;border-top:1px solid var(--line)}
+#services{background:#0a1221;padding-top:72px}
+h2{font-size:clamp(36px,3.45vw,52px);margin:15px 0 40px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+article{--accent:var(--green);position:relative;background:linear-gradient(128deg,#101f2e,#0d1727 65%);border:1px solid #263749;border-radius:20px;padding:36px;transition:border-color .25s}
+article+article{--accent:var(--violet);background:linear-gradient(128deg,#191d37,#0e1728 65%)}
+article:hover{border-color:var(--accent)}
+.icon{display:grid;place-items:center;width:54px;height:54px;border-radius:15px;background:color-mix(in srgb,var(--accent) 10%,transparent);border:1px solid color-mix(in srgb,var(--accent) 28%,transparent);color:var(--accent)}
+.icon svg{width:27px;height:27px}
+h3{font-size:clamp(24px,2vw,30px);letter-spacing:-.035em;line-height:1.22;margin:24px 0 14px}
+article p{max-width:46ch}
+ul{list-style:none;padding:22px 0 0;margin:25px 0 29px;border-top:1px solid var(--line)}
+li{display:flex;align-items:baseline;gap:12px;margin:7px 0;color:#d7e1ee}
+li:before{content:"";width:10px;height:5px;flex:none;border-bottom:2px solid var(--accent);border-left:2px solid var(--accent);transform:rotate(-45deg) translateY(-3px)}
+.more{color:var(--accent);font-weight:600;gap:9px;width:fit-content}
+.steps,.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:46px}
+.step{position:relative}
+.step b{display:grid;place-items:center;width:46px;height:46px;color:var(--green);border:1px solid #285551;background:#0d2429;border-radius:50%;font:600 16px Consolas,monospace}
+.step:not(:last-child):after{content:"";position:absolute;top:23px;left:60px;right:-32px;border-top:1px dashed #3c5768}
+.step h3{font-size:23px}
+#why{padding:52px 0;background:linear-gradient(105deg,#0e202c,#111932);border-bottom:1px solid var(--line)}
+#why h2{font-size:30px;margin:0 0 30px;letter-spacing:-.035em}
+.facts strong{display:block;font-size:26px;color:var(--green);letter-spacing:-.035em}
+.facts div+div{border-left:1px solid #34415a;padding-left:32px}
+#contact{text-align:center;background:radial-gradient(ellipse at 50% 100%,#102d32,transparent 65%);padding:96px 0}
+#contact h2{margin:0 0 18px}
+#contact p{max-width:555px;margin:auto;font-size:18px}
+#contact .actions,.mail{justify-content:center}
+.mail{margin-top:24px;gap:9px;color:#c6d1e2;user-select:all}
+#status{min-height:25px;color:var(--green);font-size:14px}
+footer{border-top:1px solid var(--line);color:#97a7bc;font-size:14px;text-align:center;padding:25px 10px}
+@media(max-width:1000px){.wrap{width:91%}.links{gap:18px}.steps,.facts{gap:25px}.step:not(:last-child):after{right:-12px}article{padding:26px}.hero .btn{padding:0 16px}.art{left:48%}h1{font-size:6vw}}
+@media(max-width:820px){.links{display:none}.hero .wrap{padding:55px 0 0}.art{position:relative;transform:none;left:auto;top:auto;width: min(108%,580px);margin:-3% auto -5%}.intro{width:100%;max-width:550px;margin:auto}.hero{text-align:center}.actions{justify-content:center}h1{font-size:clamp(42px,9vw,70px)}.grid,.steps,.facts{grid-template-columns:1fr}.steps{gap:32px}.step{padding-left:64px}.step b{position:absolute;left:0;top:0}.step h3{margin-top:0}.step:not(:last-child):after{left:23px;top:54px;bottom:-23px;right:auto;border-left:1px dashed #3c5768;border-top:none}.facts div+div{border:0;border-top:1px solid #34415a;padding:18px 0 0}.block,#contact{padding:62px 0}.wrap{width:88%}article p{max-width:none}}
+@media(max-width:540px){nav{height:68px}.brand{font-size:17px;gap:6px}.brand svg{width:29px}.brand span span{display:block;font-size:12px;letter-spacing:.4px;margin-top:4px}nav .btn{font-size:13px;padding:0 11px;gap:5px;min-height:40px}nav .i{width:16px}.hero .label{font-size:10px}.hero .wrap{padding-top:48px}h1{font-size:9.45vw;margin:22px 0 18px}.intro,#contact p{font-size:16px}.actions{margin-top:26px;gap:11px}.actions .btn{width:100%;min-height:49px}.art{width:117%;margin:-1% -8.5% -4%}#services{padding-top:48px}h2{margin-bottom:28px;font-size:34px}article{padding:23px}li{font-size:15px}.step{padding-left:53px}.step h3{font-size:21px}.step b{width:38px;height:38px}.step:not(:last-child):after{left:19px;top:46px}.mail{font-size:15px}footer{font-size:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.dash{animation:none}.btn{transition:none}}
+</style>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="up" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+<symbol id="audit" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="17" rx="3"/><path d="M2 8h20M6 5.5h.2m3 0h.2M6 16l4-4 3 3 5-5"/></symbol>
+</defs></svg>
+<header><nav class="wrap" aria-label="Main navigation">
+<a class="brand" href="#top"><svg width="38" height="36" viewBox="0 0 40 36" aria-hidden="true"><path fill="#55edbf" d="M0 31 12 6h8L8 31zm12 0L24 6h8L20 31z"/><path fill="#9994ff" d="m24 31 9-19 5 10-4 9z"/></svg><span>MetricFlow <span>Growth</span></span></a>
+<div class="links"><a href="#services">Services</a><a href="#process">Process</a><a href="#why">Why us</a><a href="#contact">Contact</a></div>
+<a class="btn" href="#contact">Get a Free Audit <svg class="i"><use href="#up"/></svg></a>
+</nav></header>
+<main>
+<section class="hero"><div class="wrap">
+<div class="label">B2B growth agency</div>
+<h1>More qualified leads.<br><span>Better conversions.</span></h1>
+<p class="intro">We find where your website or video loses buyers and build targeted outreach to reach the decision-makers who matter.</p>
+<div class="actions"><a class="btn" href="#contact">Get a Free Audit <svg class="i"><use href="#up"/></svg></a><a class="btn outline" href="#services">Explore Services <svg class="i" style="transform:rotate(90deg)"><use href="#arrow"/></svg></a></div>
+<svg class="art" viewBox="0 0 760 600" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="spectrum"><stop stop-color="#4841ff" stop-opacity="0"/><stop offset=".22" stop-color="#8371ff"/><stop offset=".45" stop-color="#9594ff"/><stop offset=".65" stop-color="#4fdcca"/><stop offset=".86" stop-color="#52ffbf"/><stop offset="1" stop-color="#17cdb2" stop-opacity="0"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#2cdec5" stop-opacity=".2"/><stop offset="1" stop-color="#21c2ba" stop-opacity="0"/></radialGradient>
+<radialGradient id="fade"><stop stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+<mask id="soft"><ellipse cx="411" cy="300" rx="390" ry="296" fill="url(#fade)"/></mask>
+<pattern id="mesh" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#9dcaff" stroke-opacity=".21"/><circle r="1.7" fill="#c1edff"/></pattern>
+<filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="21"/></filter>
+<linearGradient id="glass" x2=".85" y2="1"><stop stop-color="#30415a"/><stop offset="1" stop-color="#081727"/></linearGradient>
+<g id="node"><rect x="-37" y="-37" width="74" height="74" rx="21" fill="currentColor" opacity=".45" filter="url(#blur)"/><rect x="-37" y="-37" width="74" height="74" rx="21" fill="url(#glass)" stroke="currentColor" stroke-opacity=".7"/><rect x="-32" y="-32" width="64" height="64" rx="17" fill="none" stroke="#ffffff15"/></g>
+</defs>
+<ellipse cx="540" cy="235" rx="250" ry="240" fill="url(#halo)"/>
+<rect width="760" height="600" fill="url(#mesh)" mask="url(#soft)"/>
+<g fill="none" stroke="url(#spectrum)">
+<path d="M40 515C210 530 228 240 370 307S540 97 804 70" stroke-width="50" opacity=".46" filter="url(#blur)"/>
+<g id="ribbons"></g>
+<path class="dash" d="M75 531C230 530 222 239 366 296S550 74 784 85" stroke-width="3" stroke-dasharray="3 197" stroke-linecap="round"/>
+</g>
+<g fill="#e5fff8"><circle cx="268" cy="185" r="2"/><circle cx="507" cy="398" r="2"/><circle cx="578" cy="319" r="3"/><circle cx="342" cy="453" r="2"/><circle cx="420" cy="127" r="2"/><path d="m467 176 2 8 8 2-8 2-2 8-2-8-8-2 8-2zM275 404l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></g>
+<g fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(194 434) rotate(-10)" color="#b1a4ff"><use href="#node" stroke-width="1.3"/><path d="m-14-16 31 12-13 5-6 14zM4 2l12 13"/></g>
+<g transform="translate(370 302) rotate(7)" color="#83dfff"><use href="#node" stroke-width="1.3"/><use href="#target" x="-23" y="-23" width="46" height="46" stroke-width="1.6"/></g>
+<g transform="translate(576 145) rotate(-7) scale(1.15)" color="#61faca"><use href="#node" stroke-width="1.3"/><path d="M-15 14V5m10 9V-3M5 14V2m10 12V-9M-17-5l10-8 9 4 14-11m-9 0h9v8"/></g>
+</g></svg>
+</div></section>
+<section class="block" id="services"><div class="wrap">
+<div class="label">Core services</div><h2>Two ways to grow your pipeline</h2>
+<div class="grid"><article><div class="icon"><svg class="i"><use href="#audit"/></svg></div>
+<h3>Website &amp; Video Conversion Audits</h3>
+<p>Find out why visitors leave before booking a demo or requesting a quote. We review the journey from the first headline or video hook to the final click.</p>
+<ul><li>A one-page teardown with specific fixes</li><li>Recommendations for copy, pacing and calls to action</li><li>Changes ranked by impact and effort</li></ul>
+<a class="more" href="#contact">Request a free audit <svg class="i"><use href="#up"/></svg></a></article>
+<article><div class="icon"><svg class="i"><use href="#target"/></svg></div>
+<h3>Targeted B2B Lead Generation</h3>
+<p>Reach buyers who fit your offer. We identify the right companies, verify decision-makers and tailor each outreach sequence to their priorities.</p>
+<ul><li>Target accounts by industry, size and region</li><li>Verified decision-maker lists</li><li>Personalized messages and follow-up sequences</li></ul>
+<a class="more" href="mailto:metricflowgrowth@gmail.com?subject=B2B%20Lead%20Generation%20Inquiry">Discuss lead generation <svg class="i"><use href="#up"/></svg></a></article>
+</div></div></section>
+<section id="process" class="block"><div class="wrap"><div class="label">Our process</div><h2>From first review to qualified leads</h2>
+<div class="steps"><div class="step"><b>1</b><h3>Free 1-Page Audit</h3><p>Share a website or video link and the action you want buyers to take. We flag where they might drop off.</p></div>
+<div class="step"><b>2</b><h3>Custom Growth Plan</h3><p>We map out the changes to test first, which buyers to target and how to start the conversation.</p></div>
+<div class="step"><b>3</b><h3>Pipeline &amp; Conversion Boost</h3><p>We put the plan to work and track replies, booked calls and conversion rates to guide the next round of improvements.</p></div></div>
+</div></section>
+<section id="why"><div class="wrap"><h2>Why MetricFlow Growth</h2><div class="facts">
+<div><strong>1 page</strong><p>A focused audit your team can act on.</p></div>
+<div><strong>B2B focus</strong><p>For agencies, SaaS companies and service brands.</p></div>
+<div><strong>US · UK · India</strong><p>Outreach tailored to your market and buyer.</p></div>
+</div></div></section>
+<section id="contact"><div class="wrap"><h2>Where are you losing leads?</h2><p>Send your website or video link and your conversion goal. Get a free one-page audit with the fixes to make first.</p>
+<div class="actions"><a class="btn" href="mailto:metricflowgrowth@gmail.com?subject=Free%201-Page%20Audit%20Request&amp;body=Website%20or%20video%20link%3A%20%0D%0AConversion%20goal%3A%20">Request Free Audit <svg class="i"><use href="#up"/></svg></a>
+<button class="btn outline" id="copy" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M4 16a2 2 0 0 1-2-2V5a3 3 0 0 1 3-3h9a2 2 0 0 1 2 2"/></svg><span>Copy Email</span></button></div>
+<div class="mail"><span id="address">metricflowgrowth@gmail.com</span></div><div role="status" id="status"></div>
+</div></section></main>
+<footer>© 2026 MetricFlow Growth. All rights reserved.</footer>
+<script>
+const ribbons=document.getElementById('ribbons');
+for(let i=0;i<=82;i++){
+ const t=i/82, a=Math.sin(t*Math.PI), line=document.createElementNS('http://www.w3.org/2000/svg','path');
+ line.setAttribute('d','M'+(5+65*t)+' '+(386+191*t)+' C '+(170+130*t)+' '+(685-208*t)+' '+(196-24*t)+' '+(148+220*t)+' 373 '+(305+69*t-52*a)+' S '+(514+76*t)+' '+(30+255*t)+' 809 '+(20+106*t-92*a));
+ line.setAttribute('stroke-width',i%9===0?'1.65':'.9');
+ line.setAttribute('opacity',String(.35+.55*a));ribbons.append(line)
+}
+const copy=document.getElementById('copy'),address=document.getElementById('address'),feedback=document.getElementById('status');
+let timer;
+copy.addEventListener('click',async()=>{
+ clearTimeout(timer);let ok=false;
+ try{await navigator.clipboard.writeText(address.textContent);ok=true}catch{
+ const selection=window.getSelection(),range=document.createRange();range.selectNodeContents(address);selection.removeAllRanges();selection.addRange(range);
+ try{ok=document.execCommand('copy')}catch{}
+ if(ok)selection.removeAllRanges()
+ }
+ copy.querySelector('span').textContent=ok?'Copied!':'Copy Email';
+ feedback.textContent=ok?'Email copied to clipboard.':'Email selected. Press Ctrl+C or use your device’s Copy command.';
+ timer=setTimeout(()=>{copy.querySelector('span').textContent='Copy Email';feedback.textContent=''},4000)
+});
+</script></body></html>
